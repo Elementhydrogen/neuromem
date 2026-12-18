@@ -44,7 +44,7 @@
 本项目仅依赖 **Python 3.10+ 标准库**，无需安装任何第三方科学计算包。
 
 ```bash
-git clone https://github.com/<your-username>/neuromem.git
+git clone https://github.com/Elementhydrogen/neuromem.git
 cd neuromem
 python3 -m unittest discover -s tests -v
 python3 examples/quickstart.py
