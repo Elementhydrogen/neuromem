@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuromem"
+version = "2.0.0"
+description = "Personalized 6-pillar cognitive spaced-repetition engine with Empirical Bayes brain calibration (Non-Commercial)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+authors = [
+  { name = "Cyrus E.H.Li", email = "Elementqwq@gmail.com" }
+]
+keywords = ["spaced-repetition", "fsrs", "memory", "cognitive-science", "bayesian-calibration", "education"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Education",
+  "Topic :: Scientific/Engineering",
+]
+
+[tool.setuptools.packages.find]
+include = ["neuromem*"]

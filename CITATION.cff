@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use NeuroMem in academic research or non-commercial educational tools, please cite it using this metadata."
+title: "NeuroMem: A 6-Pillar Cognitive Spaced-Repetition Engine with Empirical Bayes Brain Calibration"
+version: 2.0.0
+date-released: 2026-12-18
+license: PolyForm-Noncommercial-1.0.0
+authors:
+  - family-names: Li
+    given-names: Cyrus E.H.
+    email: Elementqwq@gmail.com
+keywords:
+  - spaced repetition
+  - FSRS-6
+  - cognitive science
+  - bayesian calibration
+  - response time
+  - memory modeling
