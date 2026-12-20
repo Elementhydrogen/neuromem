@@ -8,7 +8,7 @@ version = "2.0.0"
 description = "Personalized 6-pillar cognitive spaced-repetition engine with Empirical Bayes brain calibration (Non-Commercial)"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "PolyForm-Noncommercial-1.0.0" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [
   { name = "Cyrus E.H.Li", email = "Elementqwq@gmail.com" }
 ]

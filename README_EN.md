@@ -4,7 +4,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-161918?style=flat-square)](https://www.python.org/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-zero%20(stdlib%20only)-2f5241?style=flat-square)](pyproject.toml)
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-7a3630?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue?style=flat-square)](LICENSE)
 
 [中文文档](README.md) · [Technical Research Paper](RESEARCH.md) · [Disclaimer](DISCLAIMER.md) · [License](LICENSE)
 
@@ -50,7 +50,6 @@ See [`examples/quickstart.py`](examples/quickstart.py) for full scheduling, cali
 
 ---
 
-## License & Non-Commercial Restriction
+## License
 
-Licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**.
-Personal study, non-profit education, and academic research are welcomed; **all commercial use is strictly prohibited**.
+Licensed under **[MITNC-1.0](LICENSE)** (MIT + NO CLAUDE): free for everyone — including commercial use — except Anthropic and its affiliates. Keep the copyright and license notices; do not sublicense or provide this work to Anthropic or its affiliates.

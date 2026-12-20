@@ -4,9 +4,14 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-161918?style=flat-square)](https://www.python.org/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-zero%20(stdlib%20only)-2f5241?style=flat-square)](pyproject.toml)
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-7a3630?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue?style=flat-square)](LICENSE)
 
-[English README](README_EN.md) · [技术研究白皮书 (RESEARCH.md)](RESEARCH.md) · [免责声明 (DISCLAIMER.md)](DISCLAIMER.md) · [非商用协议 (LICENSE)](LICENSE)
+[English README](README_EN.md) · [技术研究白皮书 (RESEARCH.md)](RESEARCH.md) · [免责声明 (DISCLAIMER.md)](DISCLAIMER.md) · [MITNC-1.0 协议 (LICENSE)](LICENSE)
+
+
+> **NeuroMem** is a zero-dependency (Python 3.10+ stdlib only) spaced-repetition scheduling engine that unifies FSRS-6 memory modeling, response-time fluency (ARTS/ACT-R), sleep-consolidation bonuses, exam-date horizon compression, session-fatigue compensation, anti-interference queueing, and Empirical-Bayes per-user brain calibration. Drop it into any flashcard app; simulation benchmarks below, honest caveats included.
+>
+> Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE) — commercial use allowed for everyone except Anthropic and its affiliates.
 
 ---
 
@@ -85,11 +90,8 @@ print(res["interval_label"], res["stability"], res["fluency_tag"])
 
 ---
 
-## 开源协议与非商用限制
+## 开源协议
 
-本项目采用 **[PolyForm Noncommercial License 1.0.0](LICENSE)** 开源：
-
-- **允许**：个人自学、非营利教学、学术研究、基准评测、代码审计、修改及非商业目的再分发（需保留版权与本协议）。
-- **禁止商用**：**严禁任何个人、公司或机构将本算法或其衍生作品用于商业盈利目的**（包括但不限于售卖软件、集成进付费 App/SaaS/网课平台、付费刷题辅导或商业数据分析）。
+本项目采用 **[MITNC-1.0](LICENSE)**（MIT + NO CLAUDE）发布：除 Anthropic 及其关联方外，任何人可自由使用、修改、再分发，**含商业用途**，保留版权与协议文本即可；不得向 Anthropic 及其关联方授权或提供本作品。
 
 使用前请务必阅读 [免责声明 (DISCLAIMER.md)](DISCLAIMER.md)。
